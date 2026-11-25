@@ -11,3 +11,7 @@ This plugin exports app's data model into a image (png). The plugin source its d
 ### [Config editor](https://github.com/Informatiqal/qlbuilder-plugins/tree/main/config-edit)
 
 Manage `.qlbuilder.yaml` file from `qlBuilder` itself by adding commands to add/remove/update environments and their properties.
+
+### [Reload task logs](https://github.com/Informatiqal/qlbuilder-plugins/tree/main/reload-task-logs)
+
+Plugin for extract/download execution result logs for the configured app.
