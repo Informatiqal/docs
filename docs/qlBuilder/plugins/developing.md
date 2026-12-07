@@ -38,6 +38,7 @@ PluginMeta {
       flag: string;
       description?: string;
       defaultValue?: string | string[] | boolean;
+      required?: boolean // default is false. indicates if the option is required or not
     }[];
   };
   options?: {
